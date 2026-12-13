@@ -21,7 +21,6 @@
 
 - 🧠 Focused on **Machine Learning & AI**, from classic ML to modern deep learning
 - 🛰️ Building computer vision projects, including **satellite land cover segmentation**
-- 🎓 Studying at **Holberton School**
 - 🤝 Open to collaborating on ML, AI and web projects
 - 🌐 Portfolio: **[orkidagjeli.github.io](https://orkidagjeli.github.io)**
 
