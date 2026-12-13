@@ -1,64 +1,133 @@
-# Hi, I'm Orkida 👋
+<!-- Put this file in a PUBLIC repo named exactly: orkidagjeli/orkidagjeli  -->
 
-Welcome to my GitHub profile!
+<div align="center">
 
-I'm a developer interested in building practical software solutions and exploring the fields of **Web Development, Machine Learning, and Artificial Intelligence**.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0d1117,50:1f6feb,100:bc8cff&text=Orkida%20Gjeli&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Machine%20Learning%20%C2%B7%20AI%20%C2%B7%20Web%20Development&descAlignY=58&descSize=20&animation=fadeIn" alt="Orkida Gjeli banner" width="100%"/>
 
-I enjoy learning new technologies, solving problems, and working on projects that turn ideas into reality.
+<a href="https://github.com/orkidagjeli">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Orkida+%F0%9F%91%8B;I+train+models+that+see+the+Earth+from+space+%F0%9F%9B%B0%EF%B8%8F;I+study+Machine+Learning+%26+Modern+AI+%F0%9F%A7%A0;I+build+clean%2C+fast+websites+%F0%9F%8C%90" alt="Typing animation"/>
+</a>
+
+<br/>
+
+![Profile views](https://komarev.com/ghpvc/?username=orkidagjeli&label=Profile%20views&color=1f6feb&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/orkidagjeli?label=Followers&style=for-the-badge&logo=github&color=bc8cff&labelColor=0d1117)
+
+</div>
 
 ---
 
-## 💻 Web Development
+## 👩‍💻 About me
 
-I work on web development projects involving application development, user interfaces, and software solutions.
-
-*More projects and technologies will be added here.*
+- 🧠 Focused on **Machine Learning & AI**, from classic ML to modern deep learning
+- 🛰️ Building computer vision projects, including **satellite land cover segmentation**
+- 🎓 Studying at **Holberton School**
+- 🤝 Open to collaborating on ML, AI and web projects
+- 🌐 Portfolio: **[orkidagjeli.github.io](https://orkidagjeli.github.io)**
 
 ---
 
-## 🤖 Machine Learning & Artificial Intelligence
+## 🤖 Machine Learning & AI
 
-Here are some of my projects and learning repositories in Machine Learning and AI.
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🛰️ UNet Satellite Land Cover Segmentation
-A project focused on satellite image segmentation and land-cover classification.
+Semantic segmentation of satellite imagery with a U-Net architecture, classifying land cover types pixel by pixel.
 
-[View Repository →](https://github.com/orkidagjeli/unet-satellite-land-cover-segmentation)
+[![Repo](https://img.shields.io/badge/View%20repository-0d1117?style=for-the-badge&logo=github)](https://github.com/orkidagjeli/unet-satellite-land-cover-segmentation)
 
-### 🧠 Holberton School – Machine Learning
-Machine Learning projects and exercises developed during my studies.
+</td>
+<td width="50%" valign="top">
 
-[View Repository →](https://github.com/orkidagjeli/holbertonschool-machine_learning)
+### 📈 Beat the Baseline
+A modelling challenge: start from a baseline and improve on it through experimentation and tuning.
 
-### ✨ Holberton School – Modern AI
-Projects and exercises exploring modern Artificial Intelligence concepts and techniques.
+[![Repo](https://img.shields.io/badge/View%20repository-0d1117?style=for-the-badge&logo=github)](https://github.com/orkidagjeli/Beat-the-baseline)
 
-[View Repository →](https://github.com/orkidagjeli/holbertonschool-modern_ai)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 📊 Beat the Baseline
-A project focused on developing and evaluating machine learning solutions.
+### 🧪 Holberton School · Machine Learning
+Machine learning coursework and projects from the Holberton School curriculum.
 
-[View Repository →](https://github.com/orkidagjeli/Beat-the-baseline)
+[![Repo](https://img.shields.io/badge/View%20repository-0d1117?style=for-the-badge&logo=github)](https://github.com/orkidagjeli/holbertonschool-machine_learning)
 
-### 🏎️ Formula Uno (F1) — Collaboration
-A collaborative project developed with [Dion Dauti](https://github.com/diondauti).
+</td>
+<td width="50%" valign="top">
 
-[View Repository →](https://github.com/diondauti/F1)
+### 🚀 Holberton School · Modern AI
+Modern AI coursework and projects from the Holberton School curriculum.
 
----
+[![Repo](https://img.shields.io/badge/View%20repository-0d1117?style=for-the-badge&logo=github)](https://github.com/orkidagjeli/holbertonschool-modern_ai)
 
-## 🛠️ Technologies & Tools
-
-My technology stack includes tools and languages used across my development and AI projects.
-
-*This section can be expanded with the specific languages, frameworks, and tools used in each project.*
-
----
-
-## 📫 Connect With Me
-
-- **GitHub:** [@orkidagjeli](https://github.com/orkidagjeli)
+</td>
+</tr>
+</table>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🤝 Collaboration
+
+### 🏎️ Formula Uno (F1)
+A collaborative project built together with [@diondauti](https://github.com/diondauti).
+
+[![Repo](https://img.shields.io/badge/View%20repository-e10600?style=for-the-badge&logo=github)](https://github.com/diondauti/F1)
+
+---
+
+## 🌐 Web Development
+
+Websites and web apps live in my other repositories, browse them all on my **[portfolio](https://orkidagjeli.github.io)** or at **[github.com/orkidagjeli?tab=repositories](https://github.com/orkidagjeli?tab=repositories)**.
+
+---
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+<!-- Add or remove badges (e.g. TensorFlow, PyTorch, scikit-learn) to match what you actually use: https://shields.io -->
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=orkidagjeli&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&include_all_commits=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=orkidagjeli&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=orkidagjeli&theme=tokyonight&hide_border=true&background=0d1117&ring=bc8cff&fire=58a6ff&currStreakLabel=58a6ff" alt="Streak stats"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 📫 Let's connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://orkidagjeli.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orkidagjeli)
+
+<!-- Add LinkedIn / email badge here:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE) -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:bc8cff,50:1f6feb,100:0d1117&section=footer" width="100%" alt="footer"/>
+
+</div>
