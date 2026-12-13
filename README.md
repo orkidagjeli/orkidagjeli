@@ -138,7 +138,7 @@ Projects and exercises exploring modern Artificial Intelligence concepts and tec
 
 ### Formula Uno (F1)
 
-A collaborative project developed together with [Dion Dauti](https://github.com/diondauti).
+A collaborative project (https://github.com/diondauti).
 
 [View Repository](https://github.com/diondauti/F1)
 
