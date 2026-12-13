@@ -1,13 +1,8 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f6feb,100:bc8cff&text=Orkida%20Gjeli&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Web%20Development%20%7C%20Machine%20Learning%20%7C%20AI&descAlignY=60&descSize=18" width="100%" alt="Orkida Gjeli"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Orkida;Building+web+applications;Exploring+Machine+Learning+and+AI;Always+learning+and+creating" alt="Introduction"/>
-
-<br/>
-
-![GitHub Followers](https://img.shields.io/github/followers/orkidagjeli?style=for-the-badge&logo=github&color=1f6feb)
-![Profile Views](https://komarev.com/ghpvc/?username=orkidagjeli&style=for-the-badge&color=8957e5)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I%27m+Orkida;Building+web+applications;Exploring+Machine+Learning+and+AI;Always+learning+and+creating" alt="Introduction"/>
 
 </div>
 
@@ -19,11 +14,11 @@ I'm Orkida, a developer passionate about technology, software development, and c
 
 I enjoy both **Web Development** and **Machine Learning & Artificial Intelligence**. I love creating interactive applications, exploring intelligent systems, solving problems, and turning ideas into practical solutions.
 
-- Web application development and design.
-- Machine Learning and Artificial Intelligence.
-- Computer vision and image segmentation.
-- Learning new technologies and building projects.
-- Collaboration and teamwork.
+- Web application development and design
+- Machine Learning and Artificial Intelligence
+- Computer vision and image segmentation
+- Learning new technologies and building projects
+- Collaboration and teamwork
 
 ---
 
@@ -39,14 +34,6 @@ I enjoy developing applications that combine functionality, design, and practica
 
 A web-based HR management application for organizing employee information and HR workflows.
 
-**Technologies**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-
 [View Repository](https://github.com/orkidagjeli/hr-management-system)
 
 </td>
@@ -55,12 +42,6 @@ A web-based HR management application for organizing employee information and HR
 ### Cinemagic
 
 A cinema web application designed around discovering movies and exploring the cinema experience.
-
-**Technologies**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 [View Repository](https://github.com/orkidagjeli/Cinemagic)
 
@@ -73,10 +54,6 @@ A cinema web application designed around discovering movies and exploring the ci
 
 A programming project developed using C, demonstrating programming fundamentals and problem-solving.
 
-**Technology**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-
 [View Repository](https://github.com/orkidagjeli/Cfinalproject)
 
 </td>
@@ -86,16 +63,17 @@ A programming project developed using C, demonstrating programming fundamentals 
 
 A solution challenge project focused on food sharing and community-oriented experiences.
 
-**Technologies**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
 [View Repository](https://github.com/orkidagjeli/ShareCuisine_Solution_Challenge_2024)
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+### [➜ See all my web projects](https://github.com/orkidagjeli?tab=repositories)
+
+</div>
 
 ---
 
@@ -158,40 +136,31 @@ A collaborative project developed together with [Dion Dauti](https://github.com/
 
 ---
 
-## Technologies & Tools
+## Toolbox
 
 <div align="center">
 
-**Programming Languages**
+**Languages** &nbsp;·&nbsp; Python &nbsp;·&nbsp; C &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; HTML &nbsp;·&nbsp; CSS
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-**Frameworks & Platforms**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Focus areas** &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; Web Applications
 
 </div>
 
 ---
 
-## GitHub Statistics
+## Currently
+
+- 🔭 Exploring deep learning and computer vision
+- 🌱 Improving my web projects and writing cleaner code
+- 🤝 Open to collaborating on ML, AI and web ideas
+
+---
+
+## My Coding Activity
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=orkidagjeli&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff" alt="GitHub Statistics"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=orkidagjeli&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Most Used Languages"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=orkidagjeli&bg_color=0d1117&color=58a6ff&line=bc8cff&point=ffffff&area=true&area_color=1f6feb&hide_border=true&title_color=58a6ff" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
@@ -201,9 +170,8 @@ A collaborative project developed together with [Dion Dauti](https://github.com/
 
 ## Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-orkidagjeli-181717?style=for-the-badge&logo=github)](https://github.com/orkidagjeli)
-
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge)](https://orkidagjeli.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge)](https://github.com/orkidagjeli)
 
 Thank you for visiting my profile.
 
