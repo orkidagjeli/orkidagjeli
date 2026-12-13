@@ -21,6 +21,7 @@
 
 - 🧠 Focused on **Machine Learning & AI**, from classic ML to modern deep learning
 - 🛰️ Building computer vision projects, including **satellite land cover segmentation**
+- 🎓 Studying at **Holberton School**
 - 🤝 Open to collaborating on ML, AI and web projects
 - 🌐 Portfolio: **[orkidagjeli.github.io](https://orkidagjeli.github.io)**
 
@@ -80,7 +81,30 @@ A collaborative project built together with [@diondauti](https://github.com/dion
 
 ## 🌐 Web Development
 
-Websites and web apps live in my other repositories, browse them all on my **[portfolio](https://orkidagjeli.github.io)** or at **[github.com/orkidagjeli?tab=repositories](https://github.com/orkidagjeli?tab=repositories)**.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 CinemaGig
+A cinema web application built around the movie-going experience: browse films, discover what's showing and plan your next night out, all in a clean, responsive interface.
+
+[![Repo](https://img.shields.io/badge/View%20repository-0d1117?style=for-the-badge&logo=github)](https://github.com/orkidagjeli?tab=repositories&q=cinemagig)
+<!-- Replace the link above with the direct repo URL: https://github.com/orkidagjeli/YOUR-REPO-NAME -->
+
+</td>
+<td width="50%" valign="top">
+
+### 🏢 HR Management System
+A web-based system for managing the core of human resources: employee records, departments and day-to-day HR workflows, organised in one place with a structured database behind it.
+
+[![Repo](https://img.shields.io/badge/View%20repository-0d1117?style=for-the-badge&logo=github)](https://github.com/orkidagjeli?tab=repositories&q=hr)
+<!-- Replace the link above with the direct repo URL: https://github.com/orkidagjeli/YOUR-REPO-NAME -->
+
+</td>
+</tr>
+</table>
+
+More web projects: **[all my repositories](https://github.com/orkidagjeli?tab=repositories)** · **[portfolio](https://orkidagjeli.github.io)**
 
 ---
 
